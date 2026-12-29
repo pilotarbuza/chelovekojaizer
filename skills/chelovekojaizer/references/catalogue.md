@@ -32,6 +32,7 @@ No list of this kind is ever complete. Habits change with each model release, an
 | 1.18 | Time blindness | Stale "currently", a past event described as planned | Attach dates | D |
 | 1.19 | Contradiction at a distance | Paragraph 9 denies paragraph 2, both fluent | Read for claims only, once | D |
 | 1.20 | Arguing with nobody | Rejecting an objection or an option no one raised | Delete, or name who holds it | C |
+| 1.21 | Every judgement cushioned | Each claim gets its "but": the pilots erred, but so did the system; heroism counts, but so does the mistake | Let at least one judgement stand without a counterweight | D |
 
 ## 2. Structure
 
@@ -53,6 +54,9 @@ No list of this kind is ever complete. Habits change with each model release, an
 | 2.14 | Interchangeable order | Paragraphs could be shuffled without loss | Build a line: problem, attempt, result | D |
 | 2.15 | Text about itself | "The table below compares", "this guide covers" | Show the table | C |
 | 2.16 | Context the reader has | A reply that retells the question before answering | Answer first | C |
+| 2.17 | One paragraph, one job | Hook, background, takeaway, twist, objection, finale: each paragraph does exactly one task and leaves | Let one part take over; drop a part; let a detail stay that serves nothing | D |
+| 2.18 | Doubt that resolves on cue | "I have no good answer", then a quotable answer two lines later | Leave the doubt open, or drop it and state the view | D |
+| 2.19 | Perfect last line | A quotable ending that ties the first scene to the moral | Stop earlier, on a fact or in the middle of the thought | D |
 
 ## 3. Sentences
 
@@ -77,6 +81,7 @@ No list of this kind is ever complete. Habits change with each model release, an
 | 3.17 | Disconnected neighbours | Two smooth sentences with no logical link | Say the link, or separate them | A |
 | 3.18 | Tense drift | Past to present and back inside a scene | Fix one | A |
 | 3.19 | Tidy completeness | Every sentence full and balanced; no aside, ellipsis or interruption | Let the author's speech in where the genre allows | C |
+| 3.20 | Hidden triads | Threes without "and": «красная ручка, оценка, новая тема» | Count them across the text; keep one | D |
 
 ## 4. Words
 
@@ -116,6 +121,7 @@ No list of this kind is ever complete. Habits change with each model release, an
 | 6.6 | Reconciled ending | Conflict dissolves, a lesson is learned | Let something stay unresolved | C |
 | 6.7 | No accident in the story | Every detail serves the theme | Keep something irrelevant and true | D |
 | 6.8 | Fake memoir | Invented grandmothers and childhood summers in a personal essay | Only what the author confirms | D |
+| 6.9 | "I" with no life behind it | First-person opinions anyone could hold, no place, job or incident | Ask the author for one real episode; without it, drop the "I" | D |
 
 ## 7. Technical traces
 
@@ -143,3 +149,4 @@ A second model pass has its own tics.
 | 8.8 | A new formula: short line, long line, short line | Read the whole text once more |
 | 8.9 | Technical or legal terms simplified away | Keep terms |
 | 8.10 | The author's own quirks removed as "errors" | Keep them unless they hurt the meaning |
+| 8.11 | One rough word in smooth prose | A single slang word added as proof of life | Even out the register, or delete it | D |

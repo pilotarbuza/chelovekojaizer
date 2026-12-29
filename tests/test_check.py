@@ -91,6 +91,15 @@ class Metrics(unittest.TestCase):
         self.assertEqual(check.metrics(flat, "en")["sentence_length_cv"], 0)
         self.assertIsNone(check.metrics(HUMAN["en"], "en")["sentence_length_cv"])
 
+    def test_triads_without_conjunction(self):
+        for s, n in (("Красная ручка, оценка, новая тема.", 1), ("К порядку работы, обучению, инструкциям.", 1),
+                     ("Fast, cheap and reliable.", 1), ("Один, два, три, четыре.", 0), ("Он пришел, и мы ушли домой вместе.", 0)):
+            self.assertEqual(check.count_triads([s]), n, s)
+
+    def test_paragraph_variation(self):
+        self.assertEqual(check.metrics("One two three.\n\n" * 5, "en")["paragraph_length_cv"], 0)
+        self.assertIsNone(check.metrics("One two three.", "en")["paragraph_length_cv"])
+
     def test_turkish_morphology(self):
         m = check.metrics("Okuyarak ve yazarak öğrenmektedir. Çalışmaktadırlar. Eve gitti.", "tr")
         self.assertAlmostEqual(m["maktadir_sentence_share"], 0.667)

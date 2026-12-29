@@ -52,7 +52,8 @@ Read what the task needs:
    python3 scripts/check.py compare before.md after.md --terms terms.txt
    ```
    Explain or fix every line that `compare` prints. The script matches digits, links, quotes and names. It cannot see a changed meaning, a dropped "not", or numbers written as words, so reread both versions side by side.
-7. **Stop** when the remaining hits are there for a reason. Zero hits is not a target; a text edited down to zero usually reads flat.
+7. **Check the shape, which the script barely sees.** Write the job of each paragraph in one word. If the list reads like a plan (hook, background, lesson, objection, finale), merge or cut until it does not. If the text says "I" but contains nothing only this author could know, stop and ask for one real episode.
+8. **Stop** when the remaining hits are there for a reason. Zero hits is not a target; a text edited down to zero usually reads flat.
 
 ## Writing from scratch
 
@@ -61,7 +62,7 @@ Read what the task needs:
 3. Open with a case, a fact or the claim itself. Never open with the importance of the topic.
 4. Give the most interesting part the most room. Uneven sections are normal.
 5. Finish when the thought is finished. A final paragraph has to add something: a consequence, a doubt, a next step.
-6. Run steps 5 to 7 above on the draft.
+6. Run steps 5 to 8 above on the draft.
 
 ## What to return
 

@@ -10,6 +10,7 @@ Mostly editorial practice (C and D), except where a study is named.
 
 - Open inside the case or with the claim.
 - One example with details beats three named in passing.
+- Do not build the full set of case, lesson, objection and echoing finale. Two readers independently named exactly that shape as the machine sign in an essay with no stock phrases in it.
 - Let the author say "I think" and "I'm not sure" where that is true.
 - Exam formats (ЕГЭ, IELTS, TYT/AYT) have fixed requirements. Meet them first, then remove the padding.
 - Personal memories come from the author. Never invent them in a text someone will sign.

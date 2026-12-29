@@ -119,12 +119,26 @@ def share(count, total, per=1):
     return round(per * count / total, 3) if total else 0.0
 
 
+def count_triads(sents):
+    """Lists of exactly three short items, with or without a conjunction before the last."""
+    count = 0
+    for sentence in sents:
+        for part in re.split(r"[:;()—–]", sentence):
+            items = re.split(r",\s*(?:(?:and|or|и|или|ve|veya)\s+)?|\s(?:and|or|и|или|ve|veya)\s", part.strip(" .!?…"))
+            sizes = [len(WORD.findall(i)) for i in items]
+            # The first item may carry the start of the sentence, so only the rest must be short.
+            if len(items) == 3 and part.count(",") and all(1 <= s <= 2 for s in sizes[1:]) and 1 <= sizes[0] <= 6:
+                count += 1
+    return count
+
+
 def metrics(text, lang):
     prose = prose_only(text)
     paras = paragraphs(prose)
     sents = [s for p in paras for s in sentences(p, lang)]
     lengths = [len(WORD.findall(s)) for s in sents]
     words = [w.lower() for w in WORD.findall(" ".join(paras))]
+    plens = [len(WORD.findall(p)) for p in paras]
     n = len(words)
     lines = [l for l in without_code(text).splitlines() if l.strip()]
     running = " ".join(paras)
@@ -135,10 +149,10 @@ def metrics(text, lang):
         # Too few sentences make the variation meaningless.
         "sentence_length_cv": round(statistics.pstdev(lengths) / statistics.mean(lengths), 3)
         if len(lengths) >= 8 else None,
+        "paragraph_length_cv": round(statistics.pstdev(plens) / statistics.mean(plens), 3) if len(plens) >= 5 else None,
         "punctuation_per_100_words": share(len(re.findall(r"[.,;:!?…—–()«»\"“”]", running)), n, 100),
         "em_dashes_per_1000_words": share(running.count("—"), n, 1000),
-        "triads_per_1000_words": share(len(re.findall(
-            r"(?<![,\w])[\w’'-]+, [\w’'-]+,? (?:and|or|и|или|ve|veya) [\w’'-]+", running)), n, 1000),
+        "triads_per_1000_words": share(count_triads(sents), n, 1000),
         "list_line_share": share(sum(bool(re.match(r"\s*(?:[-*+]|\d+[.)])\s", l)) for l in lines), len(lines)),
         "headings_per_1000_words": share(sum(bool(re.match(r"#{1,6}\s", l)) for l in lines), n, 1000),
     }
@@ -266,7 +280,7 @@ def compare(before, after, lang, terms=()):
 def print_report(r):
     print(f"Language: {r['language']}\n\nMetrics")
     for key, value in r["metrics"].items():
-        print(f"  {key}: {'n/a (needs 8+ sentences)' if value is None else value}")
+        print(f"  {key}: {'n/a (text too short)' if value is None else value}")
     if "outside_baseline" in r:
         print("\nOutside the human baseline (5th to 95th percentile)")
         for key, v in r["outside_baseline"].items():
