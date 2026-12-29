@@ -57,6 +57,7 @@ No list of this kind is ever complete. Habits change with each model release, an
 | 2.17 | One paragraph, one job | Hook, background, takeaway, twist, objection, finale: each paragraph does exactly one task and leaves | Let one part take over; drop a part; let a detail stay that serves nothing | D |
 | 2.18 | Doubt that resolves on cue | "I have no good answer", then a quotable answer two lines later | Leave the doubt open, or drop it and state the view | D |
 | 2.19 | Perfect last line | A quotable ending that ties the first scene to the moral | Stop earlier, on a fact or in the middle of the thought | D |
+| 2.20 | Density drops halfway | A real argument at first, then a digest of dates, names and awards | Cut facts the argument does not use, or give them the same care | D |
 
 ## 3. Sentences
 
@@ -146,7 +147,7 @@ A second model pass has its own tics.
 | 8.5 | Facts dropped along with the fluff | Run `compare` |
 | 8.6 | New facts added to sound concrete | Ask the author |
 | 8.7 | All dashes removed from Russian | Keep the obligatory ones |
-| 8.8 | A new formula: short line, long line, short line | Read the whole text once more |
+| 8.8 | A new formula: long sentence, then a short one as a nail («Но самолет был новый.») | Count the nails. Keep one per text and fold the others into their neighbours |
 | 8.9 | Technical or legal terms simplified away | Keep terms |
 | 8.10 | The author's own quirks removed as "errors" | Keep them unless they hurt the meaning |
 | 8.11 | One rough word in smooth prose | A single slang word added as proof of life | Even out the register, or delete it | D |

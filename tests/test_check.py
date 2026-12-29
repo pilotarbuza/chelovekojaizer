@@ -68,6 +68,10 @@ class Patterns(unittest.TestCase):
         self.assertIn("ru-hidden-verb", ids("Отдел осуществляет контроль.", "ru"))
         self.assertEqual(ids("Рост производства и учреждения культуры.", "ru"), set())
 
+    def test_russian_calque(self):
+        self.assertIn("ru-calque-found", ids("Комиссия нашла, что приборы не работали.", "ru"))
+        self.assertEqual(ids("Комиссия нашла документы. Комиссия установила, что все верно.", "ru"), set())
+
     def test_traces_in_links_but_not_in_code(self):
         self.assertIn("chatbot-citation", ids("See https://a.org/?utm_source=chatgpt.com now", "en"))
         self.assertNotIn("chatbot-citation", ids("Search for `oaicite` in the file.", "en"))

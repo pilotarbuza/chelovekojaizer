@@ -39,6 +39,7 @@ The old advice of Chukovsky, Nora Gal and Ilyakhov works on generated text becau
 ## Calques from English
 
 - «Это о том, как…» → «речь о том, как…», or go straight to it
+- «комиссия нашла, что…» (found that) → «установила», «пришла к выводу»
 - «сделать разницу» → «изменить», «повлиять»
 - «в конце дня» in the sense "ultimately" → «в итоге»
 - «иметь место быть» → «быть»
