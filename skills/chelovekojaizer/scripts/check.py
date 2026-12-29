@@ -21,7 +21,7 @@ URL = re.compile(r"https?://[^\s<>\"'»”)\]]+")
 DOI = re.compile(r"\b10\.\d{4,9}/[^\s<>\"'»”)\]]+")
 EMAIL = re.compile(r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b")
 NUMBER = re.compile(r"\d+(?:[ \u00a0\u202f]\d{3}(?!\d))+(?:[.,]\d+)?|\d+(?:[.,:/]\d+)*")
-QUOTE = re.compile(r"«[^»\n]+»|“[^”\n]+”|„[^“”\n]+[“”]|\"[^\"\n]+\"")
+QUOTE = re.compile(r"«[^«»\n]+»|“[^“”\n]+”|„[^„“”\n]+[“”]|\"[^\"\n]+\"")
 ABBREV = {
     "ru": "т е|т д|т п|т к|др|пр|г|гг|в|вв|рис|табл|стр|с|см|ср|им|ул|д|тыс|млн|млрд|руб|проф|акад",
     "en": "e g|i e|etc|vs|cf|al|Dr|Mr|Mrs|Ms|Prof|Inc|Ltd|St|Fig|No(?=\\.\\s?\\d)|pp|p|approx",

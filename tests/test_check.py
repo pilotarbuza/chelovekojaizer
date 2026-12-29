@@ -2,6 +2,7 @@ import json
 import re
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -72,6 +73,10 @@ class Patterns(unittest.TestCase):
         self.assertIn("ru-calque-found", ids("Комиссия нашла, что приборы не работали.", "ru"))
         self.assertEqual(ids("Комиссия нашла документы. Комиссия установила, что все верно.", "ru"), set())
 
+    def test_russian_number_grouping(self):
+        self.assertIn("ru-four-digit-space", ids("В баках было 7 682 литра.", "ru"))
+        self.assertEqual(ids("Было 7682 литра, нужно 22 300, а всего 1 200 000.", "ru"), set())
+
     def test_traces_in_links_but_not_in_code(self):
         self.assertIn("chatbot-citation", ids("See https://a.org/?utm_source=chatgpt.com now", "en"))
         self.assertNotIn("chatbot-citation", ids("Search for `oaicite` in the file.", "en"))
@@ -79,6 +84,11 @@ class Patterns(unittest.TestCase):
     def test_quotations_and_code_are_skipped(self):
         self.assertEqual(ids("Он сказал: «Это играет ключевую роль в жизни города».", "ru"), set())
         self.assertEqual(ids("```\nIt plays a crucial role.\n```\n", "en"), set())
+
+    def test_unclosed_quotes_stay_fast(self):
+        start = time.time()
+        check.analyse("«" * 20000, "ru")
+        self.assertLess(time.time() - start, 2)
 
     def test_line_numbers(self):
         hit = check.find_patterns("One.\n\nTwo.\n\nIn conclusion, it works.\n", "en")[0]["hits"][0]

@@ -34,6 +34,7 @@ The old advice of Chukovsky, Nora Gal and Ilyakhov works on generated text becau
 - «Данный» → «этот». «Является» → a dash or a real verb. Keep it in definitions.
 - «Осуществление», «обеспечение», «проведение», «реализация» usually hide who did what.
 - «Было принято решение» → who decided.
+- «Имеет место быть» is an error made of two phrases: «имеет место» and «есть».
 - One adverbial participle clause per sentence. The hanging one («Подъезжая к станции, у меня слетела шляпа») is an error.
 
 ## Calques from English
@@ -42,7 +43,6 @@ The old advice of Chukovsky, Nora Gal and Ilyakhov works on generated text becau
 - «комиссия нашла, что…» (found that) → «установила», «пришла к выводу»
 - «сделать разницу» → «изменить», «повлиять»
 - «в конце дня» in the sense "ultimately" → «в итоге»
-- «иметь место быть» → «быть»
 - «ваш, вы» in every sentence: Russian drops possessives. «Вымойте руки», not «Вымойте ваши руки»
 - Subject first in every sentence. Russian puts the new information last: «В 1983 году у самолета кончилось топливо»
 
@@ -57,6 +57,14 @@ The old advice of Chukovsky, Nora Gal and Ilyakhov works on generated text becau
 
 What gives a model away is the *optional* dash: a punchline at the end of a sentence, or a pair of dashes where commas would do. Rewrite those.
 
+Which mark to type:
+
+- Follow the author's own texts, and use one kind throughout.
+- With no sample: em dash (—) in papers, documents and print; en dash (–) in posts and chats, where a long dash stands out because keyboards do not have it.
+- Ranges take an en dash without spaces: 1953–1954.
+
+Changing the length of the mark does not make a text more human. Removing the needless ones does.
+
 ## Typography
 
 - Headings: capital on the first word and names only. «Как Работает Наш Сервис» is an English habit.
@@ -64,6 +72,8 @@ What gives a model away is the *optional* dash: a punchline at the end of a sent
 - Spaces around the em dash; none in number ranges.
 - «Ё»: follow the author or the house style and be consistent. Most adults type «е», so «ё» in every word of a casual text looks machine-made, while children's books and dictionaries require it.
 - Decimal comma: 1,5.
+- Four-digit numbers are set solid, longer ones in groups of three: 7682, but 22 300. In a table column, group all of them alike.
+- A name after a job title needs no commas by default: «второй пилот Морис Квинтал». Commas are right when the name clarifies who is meant; out of habit they copy English "the first officer, Maurice Quintal,".
 
 ## Rhythm and voice
 

@@ -33,6 +33,7 @@ No list of this kind is ever complete. Habits change with each model release, an
 | 1.19 | Contradiction at a distance | Paragraph 9 denies paragraph 2, both fluent | Read for claims only, once | D |
 | 1.20 | Arguing with nobody | Rejecting an objection or an option no one raised | Delete, or name who holds it | C |
 | 1.21 | Every judgement cushioned | Each claim gets its "but": the pilots erred, but so did the system; heroism counts, but so does the mistake | Let at least one judgement stand without a counterweight | D |
+| 1.22 | Figure taken from a retelling | A number copied from an encyclopedia or a news story differs from the report behind it | Open the primary source | D |
 
 ## 2. Structure
 
@@ -150,4 +151,5 @@ A second model pass has its own tics.
 | 8.8 | A new formula: long sentence, then a short one as a nail («Но самолет был новый.») | Count the nails. Keep one per text and fold the others into their neighbours |
 | 8.9 | Technical or legal terms simplified away | Keep terms |
 | 8.10 | The author's own quirks removed as "errors" | Keep them unless they hurt the meaning |
-| 8.11 | One rough word in smooth prose | A single slang word added as proof of life | Even out the register, or delete it | D |
+| 8.11 | One slang word dropped into smooth prose as proof of life | Even out the register, or delete it |
+| 8.12 | Living details cut as irrelevant | Keep the odd true thing: the go-kart race on the runway where the plane came down |

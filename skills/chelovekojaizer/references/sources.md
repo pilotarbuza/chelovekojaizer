@@ -18,12 +18,12 @@ The figures were read through an automated page reader, not copied by hand from 
 - Russell, Karpinska, Iyyer (2025). *People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text.* ACL 2025. [Paper](https://aclanthology.org/2025.acl-long.267.pdf). A vote of five experienced readers misjudged 1 of 300 articles; inexperienced readers were close to chance.
 - Chakrabarty, Laban, Wu (2025). *Can AI writing be salvaged?* CHI 2025. [arXiv:2409.14509](https://arxiv.org/abs/2409.14509). Seven types of problems professional writers fix.
 - Korkmaz, Alkan, Koçak (2026). Detection of generated Turkish text. *Electronics* 15(21), 5108. [Paper](https://www.mdpi.com/2079-9292/15/21/5108). Turkish punctuation, type-token ratio, false alarms on Wikipedia.
+- Kobak et al. (2025). *Delving into LLM-assisted writing in biomedical publications through excess vocabulary.* Science Advances. [arXiv:2406.07016](https://arxiv.org/abs/2406.07016)
+- Sun et al. (2025). *Idiosyncrasies in Large Language Models.* ICML 2025. [arXiv:2502.12150](https://arxiv.org/abs/2502.12150). Model fingerprints largely survive paraphrase and translation, which is why synonym swapping is pointless.
 
 ## Used through a literature survey, not rechecked
 
-- Kobak et al. (2025). *Delving into LLM-assisted writing in biomedical publications through excess vocabulary.* Science Advances. [arXiv:2406.07016](https://arxiv.org/abs/2406.07016)
 - Juzek, Ward (2025). *Why Does ChatGPT "Delve" So Much?* COLING 2025. [arXiv:2412.11385](https://arxiv.org/abs/2412.11385)
-- Sun et al. (2025). *Idiosyncrasies in Large Language Models.* ICML 2025. [arXiv:2502.12150](https://arxiv.org/abs/2502.12150). Model fingerprints largely survive paraphrase and translation, which is why synonym swapping is pointless.
 - Padmakumar, He (2024). *Does Writing with Language Models Reduce Content Diversity?* ICLR 2024
 - Liang et al. (2023). *GPT detectors are biased against non-native English writers.* Patterns 4(7). [PubMed](https://pubmed.ncbi.nlm.nih.gov/37521038/)
 - Shamardina et al. (2025). *CoAT: Corpus of artificial texts.* Natural Language Processing 31(1). [Data](https://huggingface.co/datasets/RussianNLP/coat)
@@ -45,6 +45,8 @@ We ran the patterns over human-written text from Universal Dependencies treebank
 | Russian, SynTagRus test | 115,406 | 2.7 |
 | Turkish, BOUN train | 73,493 | 1.2 |
 | English, GUM test | 22,928 | 0.5 |
+
+Lists of exactly three short items ("triads") came to 1.2 per 1,000 words in the Russian corpus, 0.8 in the Turkish and 0.3 in the English one.
 
 ## Known gaps
 
