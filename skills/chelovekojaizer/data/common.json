@@ -1,0 +1,9 @@
+{"lang": "common", "version": "2026-12", "patterns": [
+  {"id": "chatbot-citation", "category": "trace", "severity": 3, "evidence": "C", "regex": "turn\\d+(?:search|news|view|fetch|image)\\d+|oaicite|contentReference|utm_source=(?:chatgpt\\.com|openai|copilot\\.com)", "hint": "Chatbot citation residue. Remove it and check the source it pointed to."},
+  {"id": "placeholder", "category": "trace", "severity": 3, "evidence": "C", "regex": "\\[(?:your|insert|add|enter|ваш[аеи]?|вставьте|укажите|adınız|buraya)[^\\]\\n]{0,60}\\](?!\\()", "hint": "Unfilled placeholder. Fill it with real data or ask the author."},
+  {"id": "emoji-heading", "category": "format", "severity": 2, "evidence": "C", "regex": "^\\s*(?:#{1,6}\\s+|[-*]\\s+)[\\U0001F300-\\U0001FAFF\\u2600-\\u27BF]", "hint": "Emoji used as a heading or bullet marker."},
+  {"id": "bold-list-label", "category": "format", "severity": 1, "min": 3, "evidence": "C", "regex": "^\\s*(?:[-*+]|\\d+[.)])\\s+\\*\\*[^*\\n]{1,60}\\*\\*", "hint": "Every list item opens with a bold label. Use prose or plain items unless readers scan it."},
+  {"id": "markdown-rule-between-sections", "category": "format", "severity": 1, "min": 2, "evidence": "C", "regex": "^\\s*(?:-{3,}|\\*{3,}|_{3,})\\s*$", "hint": "Horizontal rules between sections. Headings already separate them."},
+  {"id": "emphatic-periods", "category": "construction", "severity": 2, "evidence": "C", "regex": "(?:^|(?<=[.!?] ))[^\\W\\d_]{2,10}\\. [^\\W\\d_]{2,10}\\. [^\\W\\d_]{2,10}\\.(?=\\s|$)", "hint": "One-word fragments for drama. Write the sentence."},
+  {"id": "arrow-connector", "category": "format", "severity": 1, "evidence": "D", "regex": "[^\\W\\d_] ?(?:→|⇒) ?[^\\W\\d_]", "hint": "Arrow instead of a verb. Fine in notes, odd in prose."}
+]}
